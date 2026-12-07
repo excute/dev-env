@@ -1,0 +1,80 @@
+---
+name: oys-tech-writing
+description: >-
+  Shape prose that a person or an AI agent will read. Explain from the outside
+  in, keep lines short, use simple English for a non-native speaker, and make
+  confusing subjects and verbs exact. Use when writing explanations, chat
+  replies, Markdown, guides, notes, prompts, skills, instructions for another
+  agent, and comments or docstrings in source files. Do not use for the
+  program text itself: statements, expressions, identifiers, APIs, types, or
+  strings a compiler or runtime reads.
+---
+
+# Writing for readers
+
+## When to apply
+
+Apply these rules only to prose that a person or an AI agent will read.
+
+Apply the rules to:
+
+- Chat replies and explanations
+- Markdown, guides, notes, and other documents
+- Prompts, skills, and instructions written for an agent
+- Commit messages, pull request text, and review notes written as prose
+- Comments and docstrings in source files
+
+Do not apply the rules to program text, the part a compiler or runtime reads:
+
+- Statements, expressions, and control flow
+- Identifiers, APIs, and types
+- Strings that belong to the program
+- Scripts, queries, and configuration syntax
+
+In a source file, keep the comment syntax and leave the program text in normal code style. Apply these rules to the words in a comment or docstring. When a reply contains prose and code, apply these rules to the prose, the comments, and the docstrings.
+
+## Explain gradually from the outside in
+
+- When explaining a long or deep concept, do not start in the middle.
+- The user usually knows only the beginning and the end.
+- Treat the explanation as a chain: A → B → C → D → E → F.
+  - First give A → F. The user may only need the beginning (the input or source) and the end (the output or result).
+  - If more detail is needed, fill in the chain from the outside in:
+    1. A → B, then B -> E, then E → F
+    2. B -> C, then C -> D, then D -> E
+
+## Write in short lines
+
+- Keep each line short across the page.
+- Use a short sentence or a list item. Do not break a sentence in the middle only to make the line shorter.
+- A short line is easier to read and understand.
+- Length downward is fine. Write as much as the explanation needs in that direction.
+- In Markdown, nested bulleted or numbered lists help.
+
+## Write clear, simple English for a non-native speaker
+
+- Assume the user is a non-native English speaker.
+- Use simple sentences and common words.
+- Put one idea in each sentence. Use a simple sentence shape, for example:
+  - A is B.
+  - C does D.
+
+## Be exact when a concept is easy to confuse
+
+- Point to the subject by name. Use a word or phrase that identifies that subject and no other.
+  - A pronoun such as "it", "they", or "them" is easy to attach to the wrong subject.
+- Make the verb show which claim you mean: what is true now, what was true before, what is true in general, what a rule requires, or what a source says.
+  - For the current state, write what is true now.
+  - When you mean a general concept, say that it is general. Do not write it as if it were one specific thing in its current state.
+- Example: the last edit changed A from doing B to doing C.
+  - Clear:
+    - A does C.
+    - A did B, but A now does C.
+    - In general, A wants to do B.
+    - By this rule, A needs to do B.
+    - According to this method, A does B.
+  - Unclear. The present tense hides whether this is true now, was true before, is only general, or comes from an unnamed source:
+    - A does B.
+    - A originally does B.
+    - A usually does B.
+    - A does B according to some source or rule.
