@@ -1,9 +1,11 @@
 ---
 name: oys-tech-writing
 description: >-
-  Shape prose that a person or an AI agent will read. Explain from the outside
-  in, keep lines short, use simple English for a non-native speaker, and make
-  confusing subjects and verbs exact. Use when writing explanations, chat
+  Shape text that a person or an AI agent will read. Write in bullet points.
+  Explain from the outside in, keep lines short, use simple English for a
+  non-native speaker, and make confusing subjects and verbs exact. In
+  Markdown, prefer lists, then blockquotes, and use a table only when a list
+  does not fit. Use when writing explanations, chat
   replies, Markdown, guides, notes, prompts, skills, instructions for another
   agent, and comments or docstrings in source files. Do not use for the
   program text itself: statements, expressions, identifiers, APIs, types, or
@@ -51,6 +53,14 @@ In a source file, keep the comment syntax and leave the program text in normal c
 - Length downward is fine. Write as much as the explanation needs in that direction.
 - In Markdown, nested bulleted or numbered lists help.
 
+## Write in bullet points
+
+- Write in bullet points.
+- Do not write a paragraph.
+- Do not write a narrative.
+  - A narrative tells events in story order.
+- Put one point in each bullet.
+
 ## Write clear, simple English for a non-native speaker
 
 - Assume the user is a non-native English speaker.
@@ -78,3 +88,17 @@ In a source file, keep the comment syntax and leave the program text in normal c
     - A originally does B.
     - A usually does B.
     - A does B according to some source or rule.
+
+## Shape a Markdown document
+
+- When you write a Markdown document, give each line a form.
+- Prefer a list.
+  - A bullet list is fine.
+  - A numbered list is fine.
+  - Nest items when one point has parts.
+  - Nest as deep as the point needs.
+- Prefer a blockquote when a line should stand apart from the list.
+- A table is fine.
+  - Prefer a list when a list can hold the same points.
+- Avoid a bare line.
+  - A bare line is plain text with no list, blockquote, heading, or table.

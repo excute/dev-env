@@ -17,6 +17,7 @@ export GO_1_25_6_BIN=$HOME/sdk/go1.25.6/bin
 export GO_1_26_3_BIN=$HOME/sdk/go1.26.3/bin
 export GO_1_26_4_BIN=$HOME/sdk/go1.26.4/bin
 export GO_1_26_7_BIN=$HOME/sdk/go1.26.7/bin
+export GO_1_26_11_BIN=$HOME/sdk/go1.26.11/bin
 
 export GO_1_27_0_BIN=$HOME/sdk/go1.27.0/bin
 
