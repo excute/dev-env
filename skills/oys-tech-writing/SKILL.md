@@ -100,5 +100,6 @@ In a source file, keep the comment syntax and leave the program text in normal c
 - Prefer a blockquote when a line should stand apart from the list.
 - A table is fine.
   - Prefer a list when a list can hold the same points.
+  - When converting a table into a list, write rows as sections and columns as item titles before the colon.
 - Avoid a bare line.
   - A bare line is plain text with no list, blockquote, heading, or table.
