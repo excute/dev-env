@@ -48,7 +48,8 @@ In a source file, keep the comment syntax and leave the program text in normal c
 ## Write in short lines
 
 - Keep each line short across the page.
-- Use a short sentence or a list item. Do not break a sentence in the middle only to make the line shorter.
+- Use a short sentence or a list item.
+  - Do not break a sentence in the middle only to make the line shorter.
 - A short line is easier to read and understand.
 - Length downward is fine. Write as much as the explanation needs in that direction.
 - In Markdown, nested bulleted or numbered lists help.
@@ -91,7 +92,9 @@ In a source file, keep the comment syntax and leave the program text in normal c
 
 ## Shape a Markdown document
 
-- When you write a Markdown document, give each line a form.
+- Write sections.
+  - Write subsections under a section if there are multiple topics under a section topic.
+  - Nest as deep as needed.
 - Prefer a list.
   - A bullet list is fine.
   - A numbered list is fine.
