@@ -35,15 +35,33 @@ Do not apply the rules to program text, the part a compiler or runtime reads:
 
 In a source file, keep the comment syntax and leave the program text in normal code style. Apply these rules to the words in a comment or docstring. When a reply contains prose and code, apply these rules to the prose, the comments, and the docstrings.
 
-## Explain gradually from the outside in
+## Write in technical writing style
 
-- When explaining a long or deep concept, do not start in the middle.
-- The user usually knows only the beginning and the end.
-- Treat the explanation as a chain: A → B → C → D → E → F.
-  - First give A → F. The user may only need the beginning (the input or source) and the end (the output or result).
-  - If more detail is needed, fill in the chain from the outside in:
-    1. A → B, then B -> E, then E → F
-    2. B -> C, then C -> D, then D -> E
+- Write like technical writings like manual, academic paper, or report.
+- Do not write like literary writings.
+- Write in bullet points
+  - Do not write a paragraph.
+  - Do not write a narrative.
+    - A narrative tells events in story order.
+  - Put one point in each bullet.
+- Use technical terminology.
+
+## Write only what is necessary
+
+> - In short, do not make the reader think "So what?".
+
+- When explaining a concept, write only about that concept.
+- Do not repeat a meaning when that meaning is already clear.
+- Do not write what the concept is not.
+- Examples:
+  - Good examples:
+    - A is B.
+    - Do C.
+  - Bad examples:
+    - A is B.
+    - A is not N.
+    - Do C.
+    - D can be done instead of C, but D works bad, which is out of this topic, so there is other way E, but that is also bad, which is also out of this topic.
 
 ## Write in short lines
 
@@ -53,14 +71,6 @@ In a source file, keep the comment syntax and leave the program text in normal c
 - A short line is easier to read and understand.
 - Length downward is fine. Write as much as the explanation needs in that direction.
 - In Markdown, nested bulleted or numbered lists help.
-
-## Write in bullet points
-
-- Write in bullet points.
-- Do not write a paragraph.
-- Do not write a narrative.
-  - A narrative tells events in story order.
-- Put one point in each bullet.
 
 ## Write clear, simple English for a non-native speaker
 
@@ -89,6 +99,49 @@ In a source file, keep the comment syntax and leave the program text in normal c
     - A originally does B.
     - A usually does B.
     - A does B according to some source or rule.
+
+## Keep each child in its parent's kind of meaning
+
+- Write each child so its meaning belongs to its parent section or parent item.
+- When the parent means one kind of meaning, the items directly under the parent are only that kind.
+  - For example:
+    - When the parent means instructions, the child items are only instructions.
+    - When the parent means truth, the child items are only truths.
+    - When the parent means reasoning, the child items are only reasoning.
+    - When the parent means the subjunctive mood, the child items are only in the subjunctive mood.
+- When one item needs a different kind of meaning:
+  - Decide whether that item is necessary.
+  - If the item is necessary:
+    - Nest a new list under the parent.
+    - Start that list with the kind of meaning and a colon.
+- Examples:
+  - Good examples:
+    - How to do A:
+      - Do a1.
+        - Details:
+          - a1 makes B become C.
+      - Do a2.
+        - Safety:
+          - a2 is safe because a2 is s2.
+      - Do a3.
+  - Bad examples:
+    - How to do A:
+      - B need to be C.
+      - Do a2.
+      - a2 is s2.
+      - It is safe.
+    - Do a3.
+
+## Explain gradually from the outside in
+
+- When explaining a long or deep concept, do not start in the middle.
+- The user usually knows only the beginning and the end.
+- Treat the explanation as a chain: A → B → C → D → E → F.
+  - First give A → F. The user may only need the beginning (the input or source) and the end (the output or result).
+  - If more detail is needed, fill in the chain from the outside in:
+    1. A → B, then B -> E, then E → F
+    2. B -> C, then C -> D, then D -> E
+    3.
 
 ## Shape a Markdown document
 
