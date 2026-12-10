@@ -20,5 +20,6 @@ export GO_1_26_7_BIN=$HOME/sdk/go1.26.7/bin
 export GO_1_26_11_BIN=$HOME/sdk/go1.26.11/bin
 
 export GO_1_27_0_BIN=$HOME/sdk/go1.27.0/bin
+export GO_1_27_5_BIN=$HOME/sdk/go1.27.5/bin
 
 fish_add_path $HOME/go/bin
