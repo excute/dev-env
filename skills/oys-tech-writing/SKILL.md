@@ -135,13 +135,20 @@ In a source file, keep the comment syntax and leave the program text in normal c
 ## Explain gradually from the outside in
 
 - When explaining a long or deep concept, do not start in the middle.
-- The user usually knows only the beginning and the end.
+  - The user usually knows or wants to know only the beginning and the end.
+- Do not jump.
+  - Good example:
+    - A is B.
+    - B is C.
+    - C is D.
+  - Bad example:
+    - A is B.
+    - C is D.
 - Treat the explanation as a chain: A → B → C → D → E → F.
   - First give A → F. The user may only need the beginning (the input or source) and the end (the output or result).
   - If more detail is needed, fill in the chain from the outside in:
     1. A → B, then B -> E, then E → F
     2. B -> C, then C -> D, then D -> E
-    3.
 
 ## Shape a Markdown document
 
