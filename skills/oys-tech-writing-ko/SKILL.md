@@ -9,6 +9,7 @@ description: >-
   주석이나 docstring을 한국어로 쓸 때 사용한다. 프로그램 본문에는
   사용하지 않는다. 문장, 식, 식별자, API, 타입, 컴파일러나 런타임이
   읽는 문자열은 대상이 아니다.
+disable-model-invocation: true
 ---
 
 # 읽는 사람을 위한 글

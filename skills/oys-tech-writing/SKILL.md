@@ -10,6 +10,7 @@ description: >-
   agent, and comments or docstrings in source files. Do not use for the
   program text itself: statements, expressions, identifiers, APIs, types, or
   strings a compiler or runtime reads.
+disable-model-invocation: true
 ---
 
 # Writing for readers
