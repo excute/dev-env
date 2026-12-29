@@ -51,17 +51,16 @@ In a source file, keep the comment syntax and leave the program text in normal c
 
 > - In short, do not make the reader think "So what?".
 
+- Do not write what is not.
 - When explaining a concept, write only about that concept.
 - Do not repeat a meaning when that meaning is already clear.
-- Do not write what the concept is not.
 - Examples:
   - Good examples:
     - A is B.
     - Do C.
+    - D is necessary.
   - Bad examples:
-    - A is B.
     - A is not N.
-    - Do C.
     - D can be done instead of C, but D works bad, which is out of this topic, so there is other way E, but that is also bad, which is also out of this topic.
 
 ## Write in short lines
@@ -101,9 +100,36 @@ In a source file, keep the comment syntax and leave the program text in normal c
     - A usually does B.
     - A does B according to some source or rule.
 
+## Explain gradually from the outside in
+
+- When explaining a long or deep concept, do not start in the middle.
+  - The user usually knows or wants to know only the beginning and the end.
+- Do not jump.
+  - Good example:
+    - A is B.
+    - B is C.
+    - C is D.
+  - Bad example:
+    - A is B.
+    - C is D.
+- Treat the explanation as a chain: A → B → C → D → E → F.
+  - First give A → F. The user may only need the beginning (the input or source) and the end (the output or result).
+  - If more detail is needed, fill in the chain from the outside in:
+    1. A → B, then B -> E, then E → F
+    2. B -> C, then C -> D, then D -> E
+
 ## Keep each child in its parent's kind of meaning
 
 - Write each child so its meaning belongs to its parent section or parent item.
+- Write each child so it has a direct relationship with its parent.
+  - Example - When M1 -> M2 -> M3 is possible to explain:
+    - Good example:
+      - M1
+        - M2
+          - M3
+    - Bad example:
+      - M1
+        - M3 is because M2.
 - When the parent means one kind of meaning, the items directly under the parent are only that kind.
   - For example:
     - When the parent means instructions, the child items are only instructions.
@@ -132,24 +158,6 @@ In a source file, keep the comment syntax and leave the program text in normal c
       - a2 is s2.
       - It is safe.
     - Do a3.
-
-## Explain gradually from the outside in
-
-- When explaining a long or deep concept, do not start in the middle.
-  - The user usually knows or wants to know only the beginning and the end.
-- Do not jump.
-  - Good example:
-    - A is B.
-    - B is C.
-    - C is D.
-  - Bad example:
-    - A is B.
-    - C is D.
-- Treat the explanation as a chain: A → B → C → D → E → F.
-  - First give A → F. The user may only need the beginning (the input or source) and the end (the output or result).
-  - If more detail is needed, fill in the chain from the outside in:
-    1. A → B, then B -> E, then E → F
-    2. B -> C, then C -> D, then D -> E
 
 ## Shape a Markdown document
 
